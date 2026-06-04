@@ -1,0 +1,11 @@
+numpy>=2.0
+pandas>=2.2
+pillow>=11.0
+scikit-learn>=1.5
+pydantic>=2.7
+python-dotenv>=1.0
+langchain>=1.0
+langchain-core>=1.0
+langchain-openai>=1.0
+langgraph>=1.0
+openai>=2.0

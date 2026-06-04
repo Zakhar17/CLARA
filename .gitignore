@@ -216,3 +216,31 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CLARA local data and generated artifacts
+data/
+outputs/
+runs/
+traces/
+paper_results/proxy_layer_metrics.csv
+uv.lock
+*.parquet
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.onnx
+*.engine
+
+# Keep released model checkpoints tracked explicitly.
+!model/
+!model/best.pt
+!model/*.yaml
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*credentials*
+*secret*
+*token*

@@ -1,0 +1,5 @@
+FINAL_REPORT_TOOL_NAME = "make_the_final_annotation_report"
+CONFIG_KEY_FINAL_REASONING_EFFORT = "final_reasoning_effort"
+CONFIG_KEY_MAX_TOOL_CALLS = "max_tool_calls"
+CONFIG_KEY_FINAL_MODEL = "final_model"
+CONFIG_KEY_FINAL_REMOVE_INTERMEDIATE_IMAGES = "final_remove_intermediate_images"
